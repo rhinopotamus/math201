@@ -1,0 +1,48 @@
+\input{../header}
+
+\everymath{\displaystyle}
+\begin{document}
+%
+
+
+%\onehalfspacing
+\allowdisplaybreaks
+%##################################################################
+\section{Activity 4.4.3 -- how to write out your work}
+
+I thought it would be helpful to see how mathematicians would really carefully write out their solution to each of the parts of \href{https://activecalculus.org/single/sec-4-4-FTC.html#act-4-4-2}{Activity 4.4.3} that we did in class on Tuesday. 
+
+\begin{enumerate}[(a)]
+    \item
+    \begin{align*}
+        \int_0^1 \left(x^3 - x - e^x + 2\right)\ dx &= 
+        \left[ \dfrac{x^4}{4} - \dfrac{x^2}{2} - e^x + 2x \right|_0^1 \\
+        &= \left(\dfrac{1^4}{4} - \dfrac{1^2}{2} - e^1 + 2\cdot 1\right) -
+        \left( \dfrac{0^4}{4} - \dfrac{0^2}{2} - e^0 + 2\cdot 0 \right) \\
+        &= \left(\dfrac14 - \dfrac12 - e + 2 \right) - \left(0 - 0 - 1 + 0\right) \\
+        &= \dfrac14 - \dfrac12 - e + 2 + 1 \\
+        &= \dfrac14 -\dfrac24 - e + \dfrac84 + \dfrac44 = \dfrac{1-2+8+4}{4} - e = \dfrac{11}{4} -e
+    \end{align*}
+    \item 
+    \begin{align*}
+        \int_0^{\pi/3} & (2\sin (t) - 4\cos(t) + \sec^2(t) - \pi) \, dt =
+        \Big[ -2\cos(t) - 4\sin(t) + \tan(t) - \pi\cdot t \Big|_0^{\pi/3} \\
+        &= \left[ -2\cos\left(\dfrac{\pi}{3}\right) - 4\sin\left(\dfrac{\pi}{3}\right) + \tan\left(\dfrac{\pi}{3}\right) - \pi\cdot \left(\dfrac{\pi}{3}\right)\right] - 
+        \Big[-2\cos(0) -4\sin(0) + \tan(0) - \pi\cdot 0 \Big] \\
+        &= \left[-2\cdot\dfrac12 - 4\cdot\dfrac{\sqrt{3}}{2} +\sqrt{3} -\dfrac{\pi^2}{3}\right]  -
+        \Big[-2\cdot 1 -4\cdot 0 + 0 - 0\Big] \\
+        &= -1 - 2\sqrt{3} + \sqrt{3} - \dfrac{\pi^2}{3} + 2
+        = 1-\sqrt{3}- \dfrac{\pi^2}{3}
+    \end{align*}
+    \item 
+    \begin{align*}
+        \int_0^1 (\sqrt{x}-x^2) \, dx &= \int_0^1 \left(x^{1/2} - x^2\right)\ dx \\
+        &= \left[\dfrac{x^{3/2}}{3/2} - \dfrac{x^3}{3} \right|_0^1 \\
+        &= \left[\dfrac23 x^{3/2} - \dfrac{x^3}{3} \right|_0^1 \\
+        &= \left[\dfrac23 \cdot 1^{3/2} - \dfrac{1^3}{3} \right] - 
+            \left[\dfrac23 \cdot 0^{3/2} - \dfrac{0^3}{3} \right] \\
+        &= \dfrac23 - \dfrac13 - 0 + 0 = \dfrac13
+    \end{align*}
+\end{enumerate}
+
+\end{document}
