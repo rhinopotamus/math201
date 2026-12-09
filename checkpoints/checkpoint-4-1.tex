@@ -1,0 +1,59 @@
+\input{../header}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\rhead{Your name: \rule{8cm}{0.15mm}}
+
+\begin{document}
+
+\section{Learning target 4.1, version 1}
+
+For an object with a piecewise linear velocity function, compute the exact distance traveled and change in position of the object over a given time interval.
+
+\hrulefill
+
+A bead on a string is getting yoinked back and forth along the string with magnets or whatever.
+The bead's velocity $v(t)$ (in meters per second) at time $t$ (in seconds) is given by the graph below.
+
+\begin{tikzpicture}
+    \begin{axis}[
+        width=1.1\textwidth, height=10cm,
+        xmin=-0.5, xmax=8.5, ymin=-3, ymax=4.5,
+        xtick distance = 1, ytick distance = 1,
+        minor tick num = 1,
+        xticklabels={,,,2,,4,,6,,8},
+        yticklabels={,,-2,,,,2,,4},
+        xticklabel style={anchor=north west},
+        yticklabel style={anchor=north east},
+        major tick style={color=black, line width=1.5pt, major tick length=10pt},
+        major grid style={thin, black!50},
+        grid=both, 
+        axis lines=center, axis line style = very thick]
+        \draw[color=blue, line width=2pt] (0, 2) -- (2, -2) -- (3,-2) -- (6,4) -- (8,0);
+    \end{axis}
+\end{tikzpicture}
+
+\vspace{-1em}
+	
+	\begin{enumerate}[leftmargin=15pt]
+	
+		\item On the time interval $[2,7]$, determine the object's \textit{change in position}. Include units. 
+        \vfill
+		
+		
+		\item On the time interval $[2,7]$, is the object's \textit{total distance traveled} the same as the object's \textit{change in position}? Why or why not? If you believe these two numbers should be different, determine the object's \textit{total distance traveled}.
+		\vfill
+		
+		
+		
+		\item Give an example of a time interval $[a,b]$ on which the object traveled exactly 5 meters. Convince me that you're right.
+		\vspace{2em}
+		
+		
+    \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\end{document}

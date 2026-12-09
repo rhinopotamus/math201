@@ -1,0 +1,247 @@
+\input{../header}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\rhead{Your name: \rule{8cm}{0.15mm}}
+
+\everymath{\displaystyle}
+\begin{document}
+%
+
+
+%\onehalfspacing
+\allowdisplaybreaks
+%##################################################################
+\section{Chapter 4 checkpoint!}
+
+Chapter 4 scorecard:
+\begin{center}
+    \begin{tabular}{|m{3.75cm}|*{5}{m{2.4cm}|}} \hline
+        Learning target: & 
+        4.1 &
+        4.2 &
+        4.3 &
+        Antiderivative shortcut rules &
+        4.4 \\\hline
+        Your confidence level before starting (0-5): & &&&&\\\hline
+        Your confidence level after the quiz (0-5):  & &&&&\\\hline
+        The mark you earned on this attempt: 
+        & Success! \newline Try again!
+        & Success! \newline Try again!
+        & Success! \newline Try again!
+        & Success! \newline Try again!
+        & Success! \newline Try again!\\\hline
+
+    \end{tabular}
+\end{center}
+
+Before anything else, please do the following:
+\begin{itemize}
+    \item Rank your confidence.
+    \item Separate the pages and make sure your name is on each one.
+\end{itemize}
+
+Then do the quiz! Some reminders:
+\begin{itemize}
+    \item Open notes, closed computer.
+    \item If you need more room to write, use the back of the same learning target page, or ask me for some scratch paper.
+    \item Read the questions carefully and make sure you're answering each part.
+    \item Use good grammar for derivative problems.
+    \item Show all your work and explain all your thinking!
+\end{itemize}
+ 
+
+Have fun and do your best! I believe in u $\heartsuit$
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Learning target 4.1, version 1}
+
+For an object with a piecewise linear velocity function, compute the exact distance traveled and change in position of the object over a given time interval.
+
+\hrulefill
+
+A bead on a string is getting yoinked back and forth along the string with magnets or whatever.
+The bead's velocity $v(t)$ (in meters per second) at time $t$ (in seconds) is given by the graph below.
+
+\begin{tikzpicture}
+    \begin{axis}[
+        width=1.1\textwidth, height=10cm,
+        xmin=-0.5, xmax=8.5, ymin=-3, ymax=4.5,
+        xtick distance = 1, ytick distance = 1,
+        minor tick num = 1,
+        xticklabels={,,,2,,4,,6,,8},
+        yticklabels={,,-2,,,,2,,4},
+        xticklabel style={anchor=north west},
+        yticklabel style={anchor=north east},
+        major tick style={color=black, line width=1.5pt, major tick length=10pt},
+        major grid style={thin, black!50},
+        grid=both, 
+        axis lines=center, axis line style = very thick]
+        \draw[color=blue, line width=2pt] (0, 2) -- (2, -2) -- (3,-2) -- (6,4) -- (8,0);
+    \end{axis}
+\end{tikzpicture}
+
+\vspace{-1em}
+	
+	\begin{enumerate}[leftmargin=15pt]
+	
+		\item On the time interval $[2,7]$, determine the object's \textit{change in position}. Include units. 
+        \vfill
+		
+		
+		\item On the time interval $[2,7]$, is the object's \textit{total distance traveled} the same as the object's \textit{change in position}? Why or why not? If you believe these two numbers should be different, determine the object's \textit{total distance traveled}.
+		\vfill
+		
+		
+		
+		\item Give an example of a time interval $[a,b]$ on which the object traveled exactly 5 meters. Convince me that you're right.
+		\vspace{2em}
+		
+		
+    \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Learning target 4.2, version 1}
+
+\iffalse
+IN2: Find approximations to definite integrals using variations of Riemann sums.
+
+INx: Correctly interpret the meaning of an area under a curve using the ideas of net change, displacement, etc. Apply the appropriate units to the value.
+
+\hrulefill
+\fi
+
+The rate at which pollution escapes a scrubbing process at a manufacturing plant increases over time as filters and other technologies become less effective. Suppose that the rate of pollution (measured in tons per week) is given by the function $r$ that is pictured below. Throughout this problem, we're interested in $\displaystyle\int_{t=0}^5 r(t)\, dt$.
+
+\includegraphics[width=0.5\textwidth]{../images/IN2-v1.png}
+\includegraphics[width=0.5\textwidth]{../images/IN2-v1.png}
+\begin{enumerate}[(a)]
+\item On the first graph above, carefully draw the \textit{left} Riemann sum with \textbf{four} rectagles of uniform width. (How wide should each rectangle be?)
+\item On the second graph above, carefully draw the \textit{right} Riemann sum with \textbf{four} rectangles.
+\item If $r(t) = 0.5 e^{0.5t}$, compute both of these Riemann sums. Show your work for computing the heights of the rectangles. (Hint: lots of your work will overlap!)
+
+\textbf{Include units on every number you write.}
+\vfill
+\item Give your best guess for $\displaystyle\int_{t=0}^5 r(t)\, dt$, \textbf{include units}, and explain what this number means about pollution.
+\end{enumerate}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Learning target 4.3, version 1}
+
+Interpret a definite integral in terms of net signed area.
+
+\hrulefill
+
+Here is the graph of a function $h(t)$, which is made up of only straight lines and parts of circles.
+
+\includegraphics[width=\textwidth]{../images/IN1-v1.png}
+
+Use geometry ideas to compute each of the following, and explain in human words how you did it.
+
+{\everymath{\displaystyle}
+\begin{enumerate}[(a)]
+    \item $\int_{-4}^2 h(t)\, dt$
+
+    \vfill
+    \item $\int_8^7 h(t)\ dt$ \qquad (Psst: Look carefully at the order of the bounds!)
+
+    \vfill
+    \item $\int_8^{10} h(t)\, dt$
+
+    \vfill
+    \item $\int_{-4}^{10} h(t)\, dt$
+
+\end{enumerate}
+}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Antiderivative shortcut rules}
+
+Here's a reference list of shortcut rules for antiderivatives, just like the ones we had for derivatives. Your job is to explain \textit{why} each of these is right; I've given you an example to get started.
+
+\begin{itemize}[leftmargin=15pt]
+    \newcommand{\bc}{\qquad \textbf{because} \qquad}
+    \item Antiderivative trigonometric function rules:
+
+    $\int(\cos(x))\ dx = \sin(x) + C$ \bc $\dfrac{d}{dx}\Big[\sin(x) + C\Big] =\cos(x)$
+
+    $\int(\sin(x))\ dx = -\cos(x) + C$ \bc
+
+    $\int(\sec^2(x))\ dx = \tan(x) + C$ \bc
+    \item Antiderivative power function rule (where $n$ is a constant and $n\neq -1$):
+
+    $\int (x^n)\ dx = \dfrac{1}{n+1} x^{n+1} + C$ \bc
+
+    \item Antiderivative logarithmic function rule:
+
+    $\int \left(\dfrac1x\right)\ dx = \ln(x) + C$ \bc
+
+    \item Antiderivative exponential function rule (where $a > 0$ is a constant and $a \neq 1$):
+
+    $\int (a^x)\ dx = \dfrac{1}{\ln(a)} a^x + C$ \bc
+
+    \item Antiderivative constant function rule (where $k$ is a constant):
+
+    $\int (k)\ dx = k\cdot x + C$ \bc
+\end{itemize}
+
+\hrulefill
+
+Two further questions:
+\begin{enumerate}[(a),leftmargin=20pt]
+    \item Say you want to find $\int (x^{-1})\ dx$. \\
+    What happens if you try to apply the antiderivative power function rule? \\
+    Which rule should you use instead?
+    \vfill
+    \item What's the deal with the $+C$ at the end of all of these?
+    \vspace{2em}
+\end{enumerate}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\section{Learning target 4.4, version 1} % checkit 15
+
+Evaluate a definite integral using the Fundamental Theorem of Calculus.
+
+\hrulefill
+
+
+Explain and demonstrate how to compute the exact value of each of the following definite integrals using the Fundamental Theorem of Calculus:
+$\displaystyle \int_a^b f(x)\ dx = F(b) - F(a)$. 
+
+\textbf{Leave all answers in exact form, with no decimal approximations. }
+
+\begin{enumerate}[(a)]
+\item
+ \( \int_{ x=4 }^{ 6 } \left( \frac{6}{x} \right) dx\) 
+
+ \vfill
+
+\item
+ \(\int_{x= \pi/6 }^{ \pi/3} \Big(3\, \cos(x) -2 \, \sec^2\left(x\right) \Big)\ dx\)
+
+\vfill
+
+\item
+ \(\int_{x= -2 }^{ -1 } \left( 3 \, x^{3} + 10 \, x - 1 \right) dx\)
+\vfill
+\end{enumerate}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\end{document}
