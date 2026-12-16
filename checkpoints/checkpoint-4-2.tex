@@ -4,6 +4,8 @@
 
 \begin{document}
 
+\newcommand{\theplot}{}
+
 \section{Learning target 4.2, version 1}
 
 \iffalse
@@ -16,8 +18,24 @@ INx: Correctly interpret the meaning of an area under a curve using the ideas of
 
 The rate at which pollution escapes a scrubbing process at a manufacturing plant increases over time as filters and other technologies become less effective. Suppose that the rate of pollution (measured in tons per week) is given by the function $r$ that is pictured below. Throughout this problem, we're interested in $\displaystyle\int_{t=0}^5 r(t)\, dt$.
 
-\includegraphics[width=0.5\textwidth]{../images/IN2-v1.png}
-\includegraphics[width=0.5\textwidth]{../images/IN2-v1.png}
+\renewcommand{\theplot}{
+\begin{tikzpicture}
+    \begin{axis}[
+        width=0.55\textwidth, height=8cm,
+        xmin=-0.1, xmax=5.1, ymin=-0.1, ymax=6.1,
+        xtick distance = 1, ytick distance = 1,
+        minor tick num = 1,
+        major tick style={color=black, line width=1.5pt, major tick length=10pt},
+        major grid style={thin, black!50},
+        grid=both, 
+        axis lines=center, axis line style = very thick]
+        \addplot[red, ultra thick, domain=0:5] {0.5 * exp(0.5 * x)};
+    \end{axis}
+\end{tikzpicture}
+}
+\fbox{\theplot}
+\fbox{\theplot}
+
 \begin{enumerate}[(a)]
 \item On the first graph above, carefully draw the \textit{left} Riemann sum with \textbf{four} rectagles of uniform width. (How wide should each rectangle be?)
 \item On the second graph above, carefully draw the \textit{right} Riemann sum with \textbf{four} rectangles.
@@ -44,11 +62,27 @@ INx: Correctly interpret the meaning of an area under a curve using the ideas of
 A colony of bacteria in a petri dish is growing at a rate of 
 \(f(t) = 1.75^t\, \text{million bacteria per hour}\). Let's figure out how much the colony grows over the course of three hours.
 
-\fbox{\includegraphics[width=0.5\textwidth]{../images/IN2-v2.png}}
-\fbox{\includegraphics[width=0.5\textwidth]{../images/IN2-v2.png}}
+\renewcommand{\theplot}{
+\begin{tikzpicture}
+    \begin{axis}[
+        width=0.55\textwidth, height=8cm,
+        xmin=-0.1, xmax=3.1, ymin=-0.1, ymax=5.4,
+        xtick distance = 0.5, ytick distance = 1,
+        minor tick num = 1,
+        major tick style={color=black, line width=1.5pt, major tick length=10pt},
+        major grid style={thin, black!50},
+        grid=both, 
+        axis lines=center, axis line style = very thick]
+        \addplot[red, ultra thick, domain=0:3] {1.75^x};
+    \end{axis}
+\end{tikzpicture}
+}
+\fbox{\theplot}
+\fbox{\theplot}
+
 \begin{enumerate}[(a)]
-\item On the first graph above, carefully draw the \textit{left} Riemann sum with four rectagles of uniform width. (How wide should each rectangle be?)
-\item On the second graph above, carefully draw the \textit{right} Riemann sum with four rectangles.
+\item On the first graph above, carefully draw the \textit{left} Riemann sum with \textbf{four} rectagles of uniform width. (How wide should each rectangle be?)
+\item On the second graph above, carefully draw the \textit{right} Riemann sum with \textbf{four} rectangles.
 \item Compute both of these Riemann sums. Show your work for computing the heights of the rectangles. (Hint: lots of your work will overlap!)
 
 \textbf{Include units on every number you write.}
@@ -72,11 +106,27 @@ INx: Correctly interpret the meaning of an area under a curve using the ideas of
 
 Over the first year of its life, a golden retriever puppy gains weight at a rate of \[p(t) = 4.7 e^{-0.187t} \text{ kilograms per month.}\] 
 
-\fbox{\includegraphics[width=0.5\textwidth]{../images/IN2-v3.png}}
-\fbox{\includegraphics[width=0.5\textwidth]{../images/IN2-v3.png}}
+\renewcommand{\theplot}{
+\begin{tikzpicture}
+    \begin{axis}[
+        width=0.55\textwidth, height=9cm,
+        xmin=-0.1, xmax=12.2, ymin=-0.1, ymax=5,
+        xtick distance = 2, ytick distance = 1,
+        minor tick num = 1,
+        major tick style={color=black, line width=1.5pt, major tick length=10pt},
+        major grid style={thin, black!50},
+        grid=both, 
+        axis lines=center, axis line style = very thick]
+        \addplot[red, ultra thick, domain=0:12] {4.7*exp(-0.187*x)};
+    \end{axis}
+\end{tikzpicture}
+}
+\fbox{\theplot}
+\fbox{\theplot}
+
 \begin{enumerate}[(a)]
-\item On the first graph above, carefully draw the \textit{left} Riemann sum with four rectagles of uniform width. (How wide should each rectangle be?)
-\item On the second graph above, carefully draw the \textit{right} Riemann sum with four rectangles.
+\item On the first graph above, carefully draw the \textit{left} Riemann sum with \textbf{four} rectagles of uniform width. (How wide should each rectangle be?)
+\item On the second graph above, carefully draw the \textit{right} Riemann sum with \textbf{four} rectangles.
 \item Compute both of these Riemann sums. Show your work for computing the heights of the rectangles. (Hint: lots of your work will overlap!)
 
 \textbf{Include units on every number you write.}
